@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "scheme": "aveline",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "web": {
+      "bundler": "metro"
+    },
+    "name": "aveline",
+    "slug": "aveline",
+    "plugins": ["expo-font"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

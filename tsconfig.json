@@ -1,0 +1,3 @@
+{
+  "extends": "@aveline/config/tsconfig.base.json"
+}
